@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.jdk/
+data/stream_simple/
+spark-warehouse/
+metastore_db/
+derby.log
